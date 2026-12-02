@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fuel Labs provides AI strategy, integration, and automation services to help enterprises turn data, systems, and teams into an AI‑powered growth engine. Their offerings include AI adoption consulting, custom model development, system integration, and ongoing operational support, aiming to improve efficiency, decision‑making, and competitive advantage across industries.
+Fuel Labs develops Fuel, a high-performance Ethereum layer‑2 rollup powered by the FuelVM. It aims to provide fast, low‑cost transaction processing for decentralized applications, offering scalable smart‑contract execution and a developer‑friendly ecosystem.
 
-**Areas:** AI · Automation · Integration · Consulting · Enterprise
+**Areas:** Layer‑2 · Ethereum · Rollup · Blockchain · High Throughput · Smart Contracts
 
 ## Fuel Labs on APIs.io
 
 Everything profiled for Fuel Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fuel-labs/](https://apis.io/providers/fuel-labs/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Fuel GraphQL API](https://apis.io/apis/fuel-labs/fuel-graphql-api/) — GraphQL API for Fuel Labs services
 
 ### Published properties
 
@@ -86,22 +90,25 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fuellabs.ai/)
-- [Terms of service](https://fuellabs.ai/terms)
-- [Privacy policy](https://fuellabs.ai/privacy)
+- [Website](https://fuel.network/)
+- [Documentation](https://docs.fuel.network/)
+- [Getting started](https://docs.fuel.network/docs/sway/introduction/getting_started)
+- [API reference](https://docs.fuel.network/docs/sway/reference/)
+- [Blog](https://fuel.network/blog)
+- [GitHub](https://github.com/FuelLabs)
 
 ## API Evangelist rating
 
-**Kin Score 7.8** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 12.1** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 17.0 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 0.0 |
 
 **Agent readiness 3.7** — human-only
 
@@ -134,7 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fuel-labs/](https://apis.io/providers/fuel-labs/).
 
